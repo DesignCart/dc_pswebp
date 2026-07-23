@@ -118,4 +118,6 @@ GPL v2
 AUTHOR
 ---------------------------------------
 Design Cart
-https://www.designcart.pl
+<p>https://www.designcart.pl</p>
+<p>👨‍💻 author: <a href="https://www.designcart.pl/pawel-nosko.html">Paweł Nosko</a></p>
+<p>Project page: <a href="https://www.designcart.pl/laboratorium/259-optymalizacja-obrazow-w-prestashop-autokonwersja-do-webp.html">DC WebP</a></p>
